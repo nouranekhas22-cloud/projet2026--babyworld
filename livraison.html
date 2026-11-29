@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retrait et livraison</title>
+    <link rel="stylesheet" href="styl2.css">
+</head>
+<body class="livraison">
+    <form id="livraison">
+        <h2>Retrait et livraison</h2>
+
+        <div class="choix">
+            <label><input type="radio" name="mode" value="livraison" checked> Livraison</label>
+            <label><input type="radio" name="mode" value="retrait"> Retrait</label>
+        </div>
+
+        <label>Nom
+            <input type="text" id="nom">
+        </label>
+
+        <label>Téléphone
+            <input type="tel" id="tel">
+        </label>
+
+        <label id="blocAdresse">Adresse de livraison
+            <input type="text" id="adresse">
+        </label>
+
+        <button type="submit">Valider</button>
+        <p id="message"></p>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

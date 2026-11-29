@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl2.css">
+    <script src="script.js" defer></script>
+    <title>Inscription</title>
+</head>
+<body id="signup">
+    <fieldset>
+        <legend>Créer un compte</legend>
+        <form id="inscription">
+            <div>
+                <label for="username">Nom d'utilisateur :</label>
+                <input type="text" name="username" id="username">
+            </div>
+            <div>
+                <label for="gmail">Adresse e-mail :</label>
+                <input type="email" name="gmail" id="gmail">
+            </div>
+            <div>
+                <label for="mdp">Mot de passe :</label>
+                <input type="password" name="mdp" id="mdp">
+            </div>
+            <p id="message"></p>
+            <div>
+                <label for="confirm">Confirmer le mot de passe :</label>
+                <input type="password" name="confirm" id="confirm" required>
+            </div>
+            <p id="erreur"></p>
+            <div>
+                <button type="submit">S'inscrire</button>
+            </div>
+            <p>Vous avez déjà un compte ? <a href="insc.html">Se connecter</a></p>
+
+        </form>
+    </fieldset>
+</body>
+</html>
